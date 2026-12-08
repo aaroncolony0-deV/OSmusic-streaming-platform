@@ -1,0 +1,27 @@
+# ---- gonic runtime: binary, database, caches, scan artefacts --------------
+gonic/gonic
+gonic/cache/
+gonic/db/
+gonic/podcasts/
+gonic/playlists/
+# ---- sandbox / tooling noise ---------------------------------------------
+.cache/
+.local/
+.npm/
+.config/
+skills/
+Arena*/
+*.log
+# ---- python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# ---- node -----------------------------------------------------------------
+node_modules/
+dist/
+build/
+# ---- os -------------------------------------------------------------------
+.DS_Store
+Thumbs.db
